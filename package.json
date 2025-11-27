@@ -9,6 +9,6 @@
     "mongoose": "^8.19.1"
   },
   "scripts": {
-    "dev": "nodemon app.js"
+    "dev": "node app.js"
   }
 }

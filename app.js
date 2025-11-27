@@ -34,9 +34,9 @@ app.use(cookieParser());
 app.use(HttpLogger);
 
 // // Middleware - perduodame vartotojo duomenis į visus views
-app.use(authMiddleware);
+// app.use(authMiddleware);
 
-const dbURI= "mongodb://localhost:27017/klases_darbas";
+const dbURI= "mongodb://mongodb:27017/klases_darbas";
 mongoose.connect(dbURI).then(() => {
     console.log('Sėkmingai prisijungėm prie DB');
 }).catch((err) => {

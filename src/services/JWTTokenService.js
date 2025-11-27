@@ -34,7 +34,7 @@ const getUserIDFromToken = (token) => {
         const decodedToken = jwt.verify(token, SECRET_KEY);
         return decodedToken.userId;
     } catch (error) {
-        return 'Klaida verifikavant tokena';
+        return 'Klaida tikrinant tokena';
     }
 }
 
