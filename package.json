@@ -6,9 +6,11 @@
     "express": "^5.1.0",
     "express-session": "^1.18.2",
     "jsonwebtoken": "^9.0.2",
+    "migrate-mongo": "^14.0.7",
     "mongoose": "^8.19.1"
   },
   "scripts": {
-    "dev": "node app.js"
+    "dev": "node app.js",
+    "migrate": "npx migrate-mongo up"
   }
 }
